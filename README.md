@@ -66,13 +66,3 @@ algorithms/
 | MA | 158 / 160 runs | 0.01 to 0.45 s |
 
 GA and MA times are for solved runs. Measured on one CPU core; times differ between computers.
-
----
-
-## بالعربي
-
-البرنامج بيحل مسألة **Knight's Tour** (الحصان يزور كل مربع في الرقعة مرة واحدة) بتلات طرق: Backtracking وGenetic Algorithm وMemetic Algorithm، وبيقارن بينهم.
-
-**التشغيل:** افتح الـ terminal في فولدر المشروع واكتب `python main.py`. محتاج Python 3.8 أو أحدث ومعاه Tkinter، ومفيش مكتبات خارجية.
-
-**الاستخدام:** اكتب حجم الرقعة (من 1 لـ 40 ما عدا 2 و3 و4)، اختار الخوارزمية، ودوس **Start**، أو **Compare** عشان تقارن التلاتة.
